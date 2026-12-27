@@ -28,7 +28,7 @@ These results show an association between delays and lower ratings, not proof of
 |---|---|
 | `sql/` | The five queries (SQLite syntax) |
 | `docs/er_diagram.png` | ER diagram |
-| `presentation/` | Final slides, lightly corrected after the course |
+| `presentation/` | Final slides |
 
 ![ER diagram](docs/er_diagram.png)
 
